@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>هوية | قريباً</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- بوابة الدخول / Coming Soon -->
+  <main id="gate-screen" class="gate">
+    <div class="gate-card">
+      <span class="badge">COMING SOON • قريباً</span>
+      <h1>هوية</h1>
+
+      <!-- العدّاد التنازلي ليوم 2 يناير 2027 -->
+      <div class="countdown" id="countdown">
+        <div class="time-box"><span id="days">00</span><small>يوم</small></div>
+        <div class="time-box"><span id="hours">00</span><small>ساعة</small></div>
+        <div class="time-box"><span id="minutes">00</span><small>دقيقة</small></div>
+        <div class="time-box"><span id="seconds">00</span><small>ثانية</small></div>
+      </div>
+      <p class="launch-date">موعد الإطلاق: 2 يناير 2027</p>
+
+      <p class="lead">
+        أقمصة وتصاميم ثقافية تُنفّذ <strong>بالطلب</strong> — طباعة وتطريز بتفاصيل تبقى.
+      </p>
+
+      <form id="access-form" class="access-form">
+        <label for="contact-input">سجّل دخولك بالبريد الإلكتروني أو رقم الهاتف لفتح المعاينة</label>
+        <input
+          id="contact-input"
+          type="text"
+          required
+          placeholder="مثال: name@email.com أو 2507xxxxxxxx"
+        />
+        <button type="submit" class="btn-primary">دخول إلى هوية</button>
+      </form>
+
+      <p class="hint">أغلب القطع تُصنّع حسب الطلب لضمان الجودة وتقليل الهدر.</p>
+    </div>
+  </main>
+
+  <!-- واجهة الموقع بعد الدخول -->
+  <div id="site-content" class="site hidden">
+    <header class="topbar">
+      <div class="brand">هوية</div>
+      <div class="session-info">
+        <span id="user-badge"></span>
+        <button id="logout-btn" type="button" class="btn-ghost">خروج</button>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="hero-box">
+        <p class="tag">MADE TO ORDER • حسب الطلب</p>
+        <h2>تراب، حكاية، وخيط</h2>
+        <p>
+          نفتح أبوابنا يوم 2 يناير 2027 بتشكيلة تُنفّذ غالباً بالطلب: تيشيرتات أكمام قصيرة وطويلة، وبلوفرات بخيارات طباعة وتطريز.
+        </p>
+        <a href="#catalog" class="btn-primary">استعرض الخطوط القادمة</a>
+      </div>
+    </section>
+
+    <section id="catalog" class="catalog">
+      <h3>الخطوط والقطع القادمة</h3>
+      <div class="grid">
+        <article class="item">
+          <img src="images/short-sleeve.jpg" alt="تيشيرت أكمام قصيرة" />
+          <div class="item-body">
+            <span class="pill">أكمام قصيرة • طباعة / تطريز</span>
+            <h4>إصدار الأكمام القصيرة</h4>
+            <p>يُنفّذ بالطلب حسب المقاس والخامة المختارة.</p>
+          </div>
+        </article>
+
+        <article class="item">
+          <img src="images/long-sleeve.jpg" alt="تيشيرت أكمام طويلة" />
+          <div class="item-body">
+            <span class="pill">أكمام طويلة • تطريز</span>
+            <h4>إصدار الأكمام الطويلة</h4>
+            <p>تفاصيل هادئة مستوحاة من الهوية والذاكرة.</p>
+          </div>
+        </article>
+
+        <article class="item">
+          <img src="images/hoodie.jpg" alt="بلوفر هوية" />
+          <div class="item-body">
+            <span class="pill">بلوفرات • طباعة وتطريز</span>
+            <h4>بلوفرات هوية</h4>
+            <p>قطعة ثقيلة ومريحة، متاحة بنظام الطلب المسبق.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="note-band">
+      <p><strong>تنويه:</strong> أغلب قطع «هوية» تُنتج بالطلب (Made to Order) — اختيارك للمقاس ونوع العمل (طباعة أو تطريز) يضمن لك قطعة معمولة ليك مخصوص.</p>
+    </section>
+
+    <footer class="footer">
+      <p>هوية © 2027 — ترقّبوا الإطلاق الرسمي يوم 2 يناير 2027.</p>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
