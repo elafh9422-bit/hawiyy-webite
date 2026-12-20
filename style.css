@@ -182,7 +182,7 @@ body {
   padding: 48px 7%;
   background:
     linear-gradient(rgba(28, 25, 23, 0.72), rgba(74, 55, 40, 0.72)),
-    url('images/hero-earth.jpg') center/cover no-repeat;
+    url('hero-earth.jpg') center/cover no-repeat;
   color: #fff;
 }
 
